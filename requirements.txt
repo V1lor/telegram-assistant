@@ -1,0 +1,27 @@
+# Web Framework
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+email-validator>=2.1.0
+
+# Database & ORM
+sqlalchemy>=2.0.29
+asyncpg>=0.29.0
+alembic>=1.13.1
+pydantic-settings>=2.2.0
+
+# Auth
+fastapi-users[sqlalchemy]>=13.0.0
+
+# Task Queue & Redis
+celery>=5.4.0
+redis>=5.0.3
+
+# Telegram
+aiogram>=3.4.1
+
+# Parsing & AI
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+sumy>=0.11.0
+nltk>=3.8.1
